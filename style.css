@@ -1,0 +1,568 @@
+/* Global colors */
+:root {
+    --background: #0f172a;
+    --card: #1e293b;
+    --accent: #38bdf8;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+}
+
+
+/* Main website */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+
+/* Navigation */
+.navbar {
+    background-color: var(--card);
+    border-bottom: 1px solid var(--border);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: var(--accent);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
+.nav-link {
+    color: var(--text);
+    margin-left: 12px;
+    transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--accent);
+}
+
+
+/* Section layout */
+section {
+    border-bottom: 1px solid var(--border);
+}
+
+.section-label {
+    color: var(--accent);
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+
+/* Home section */
+#home {
+    padding-top: 90px !important;
+    padding-bottom: 90px !important;
+}
+
+#home h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.lead {
+    color: var(--muted);
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+
+/* Headings */
+h2 {
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+/* Information cards */
+.info-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+}
+
+.info-card h3 {
+    color: var(--accent);
+}
+
+.info-card p {
+    color: var(--text);
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+/* Primary buttons */
+.btn-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--background);
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background-color: #7dd3fc;
+    border-color: #7dd3fc;
+    color: var(--background);
+}
+
+
+/* Outline buttons */
+.btn-outline-primary {
+    border-color: var(--accent);
+    color: var(--accent);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--background);
+}
+
+
+/* Input fields */
+.form-control {
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    background-color: var(--background);
+    color: var(--text);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+}
+
+.form-control::placeholder {
+    color: var(--muted);
+}
+
+
+/* Password strength indicator */
+.progress {
+    height: 12px;
+    background-color: var(--border);
+    border-radius: 10px;
+}
+
+.progress-bar {
+    transition: width 0.3s, background-color 0.3s;
+}
+
+#strengthText,
+#quizFeedback {
+    font-weight: bold;
+}
+
+#generatedPassword {
+    font-family: monospace;
+}
+
+
+/* Multimedia */
+.media-placeholder {
+    background-color: var(--card);
+    border: 2px dashed var(--border);
+    border-radius: 12px;
+    padding: 50px 20px;
+    text-align: center;
+    color: var(--muted);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+video {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    border-radius: 12px;
+}
+
+audio {
+    width: 100%;
+    max-width: 600px;
+}
+
+
+/* Resource links */
+#resources a {
+    color: var(--accent);
+}
+
+#resources a:hover {
+    color: white;
+}
+
+
+/* Footer */
+footer {
+    background-color: var(--card);
+    color: var(--muted);
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    #home {
+        padding-top: 50px !important;
+        padding-bottom: 50px !important;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .info-card {
+        padding: 20px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
+
+
+/* Show and Hide Password Button */
+#togglePassword {
+    min-width: 85px;
+    font-weight: bold;
+}
+
+
+/* Instructional Illustrations and Diagrams */
+.instruction-image {
+    margin: 30px auto;
+    text-align: center;
+}
+
+.instruction-image img {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.instruction-image figcaption {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+/* PassGuard Logo */
+.nav-logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 8px;
+    vertical-align: middle;
+    border-radius: 8px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+
+/* Homepage Logo */
+.hero-logo {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    object-fit: contain;
+    background: transparent;
+    border-radius: 0;
+}
+
+@media (max-width: 991px) {
+    .hero-logo {
+        max-width: 320px;
+        margin-top: 20px;
+    }
+}
+
+
+/* Interactive Knowledge Quiz */
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+#quizScore {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+
+/* Three Progress Bars */
+.quiz-progress {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.quiz-segment {
+    flex: 1;
+    height: 9px;
+    border-radius: 10px;
+    background-color: var(--border);
+    transition: background-color 0.3s;
+}
+
+.quiz-segment.active {
+    background-color: var(--accent);
+}
+
+.quiz-segment.completed {
+    background-color: #22c55e;
+}
+
+
+/* Question and Answers */
+#quizQuestion {
+    color: var(--text);
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.quiz-answer {
+    padding: 15px;
+    text-align: center;
+    transition: all 0.2s;
+}
+
+.quiz-answer.correct-answer {
+    background-color: #14532d;
+    border-color: #22c55e;
+    color: white;
+    opacity: 1;
+}
+
+.quiz-answer.incorrect-answer {
+    background-color: #450a0a;
+    border-color: #ef4444;
+    color: white;
+    opacity: 1;
+}
+
+#quizFeedback {
+    min-height: 28px;
+    font-weight: bold;
+}
+
+
+/* Quiz Results */
+.quiz-results {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.quiz-trophy {
+    font-size: 64px;
+    margin-bottom: 15px;
+}
+
+#finalScore {
+    color: var(--accent);
+    font-size: 64px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#finalPercentage {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--text);
+}
+
+#finalMessage {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+#restartQuiz {
+    min-width: 160px;
+}
+
+
+/* Quiz Navigation Buttons */
+.quiz-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.quiz-navigation button {
+    min-width: 135px;
+}
+
+/* Disabled navigation button */
+.quiz-navigation button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* Highlight a completed question when revisiting */
+.quiz-segment.active.completed {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Password Manager Links */
+#resources .manager-link,
+#resources .manager-link:hover {
+    color: var(--background);
+}
+
+/* Recommended Password Managers */
+.manager-section {
+    background: #0f172a;
+    border-radius: 16px;
+    padding: 20px;
+    scroll-margin-top: 100px;
+}
+
+.manager-section > h3 {
+    color: #38bdf8;
+    margin-bottom: 16px;
+}
+
+.manager-intro {
+    color: #f1f5f9;
+    margin-bottom: 20px;
+}
+
+.manager-card {
+    display: flex;
+    flex-direction: column;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.manager-icon {
+    margin-bottom: 16px;
+}
+
+.manager-logo {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    border-radius: 16px;
+}
+
+.manager-card h3 {
+    color: #38bdf8;
+    margin-bottom: 14px;
+}
+
+.manager-description {
+    color: #f1f5f9;
+    margin-bottom: 20px;
+}
+
+.manager-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.manager-features li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 18px;
+    color: #f1f5f9;
+}
+
+.manager-features li:last-child {
+    margin-bottom: 0;
+}
+
+.manager-features li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #22c55e;
+    font-weight: bold;
+}
+
+#resources .manager-button {
+    display: block;
+    width: 100%;
+    margin-top: auto;
+    padding: 10px 20px;
+    background: #f1f5f9;
+    color: #111827;
+    border: none;
+    border-radius: 999px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+#resources .manager-button:hover {
+    background: #cbd5e1;
+    color: #111827;
+}
